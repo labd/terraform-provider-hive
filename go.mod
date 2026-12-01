@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/Khan/genqlient v0.8.1
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
-	github.com/elliotchance/pie/v2 v2.9.1
+	github.com/elliotchance/pie/v2 v2.9.3
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/hashicorp/copywrite v0.25.3
 	github.com/hashicorp/terraform-plugin-docs v0.25.0
